@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contabilidade para brasileiros nos Estados Unidos | Claudia Lima Tax &amp; Accounting</title>
+<meta name="description" content="Imposto de renda, abertura de empresa, ITIN e contabilidade mensal para brasileiros nos Estados Unidos. Atendimento em português, em Orlando e à distância nos 50 estados.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#181719">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+  /* celular primeiro: tudo abaixo vale pra 375 px; o computador entra no fim */
+  :root{
+    --noite:#181719;
+    --laranja:#fe65c3;
+    --laranja-texto:#b8157a;
+    --ceu:#fcf0f7;
+    --ceu-2:#f6dcea;
+    --branco:#fff;
+    --texto:#3d3640;
+    --suave:#75687a;
+    --linha:#eccfe0;
+    --serifa:"Playfair Display",Georgia,serif;
+    --sem:"DM Sans",system-ui,sans-serif;
+    --saida:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--sem);color:var(--texto);background:var(--ceu);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{color:var(--noite);line-height:1.1}
+  h1,h2{font-family:var(--serifa);font-weight:600;letter-spacing:-.02em}
+  h3{font-family:var(--sem);font-weight:700;letter-spacing:-.01em}
+  em{font-style:italic;color:var(--laranja-texto)}
+  :focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  section{scroll-margin-top:72px}
+
+  .faixa{background:var(--noite);color:#eadfe7;font-size:13.5px;text-align:center;padding:9px 16px;line-height:1.35}
+  .faixa b{color:#fff}
+  .so-largo{display:none}
+  @media (min-width:900px){.so-largo{display:block}}
+
+  /* cabeçalho fixo: marca e um botão só */
+  header{position:sticky;top:0;z-index:20;background:rgba(252,240,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:54px;gap:12px}
+  .marca{display:flex;align-items:center;gap:9px;line-height:1}
+  .marca{color:var(--noite)}
+  .marca .logo{height:36px;width:36px;border-radius:50%;background:var(--noite);display:block}
+  .marca span{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--laranja-texto);line-height:1.25}
+  .marca span b{display:block;font-size:13.5px;font-weight:700;letter-spacing:.06em;color:var(--noite)}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16.5px;text-align:center;transition:background .25s var(--saida),transform .15s var(--saida)}
+  .btn:active{transform:scale(.98)}
+  .btn.cheio{background:var(--laranja);color:var(--noite)}
+  .btn.cheio:hover{background:#f04fb2}
+  .btn.noite{background:var(--noite);color:#fff}
+  .btn.noite:hover{background:#000}
+  .btn.vazado{background:var(--branco);color:var(--noite);border:1.5px solid var(--linha)}
+  .btn.vazado:hover{border-color:var(--noite)}
+  .btn .seta{transition:transform .3s var(--saida)}
+  .btn:hover .seta{transform:translateX(4px)}
+  header .btn{display:none}
+  .wa{width:19px;height:19px;flex:none}
+
+  /* menu do celular: botão hambúrguer que abre um painel */
+  .menu-btn{display:none;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;margin-right:-8px;padding:0 9px;background:none;border:0;cursor:pointer}
+  .js .menu-btn{display:flex}
+  .menu-btn i{display:block;height:2px;border-radius:2px;background:var(--noite);transition:transform .25s var(--saida),opacity .2s}
+  .menu-aberto .menu-btn i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-aberto .menu-btn i:nth-child(2){opacity:0}
+  .menu-aberto .menu-btn i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .nav{border-bottom:1px solid var(--linha);background:var(--ceu)}
+  .js .nav{position:fixed;top:54px;left:0;right:0;z-index:19;display:none;box-shadow:0 22px 30px -20px rgba(16,23,43,.4)}
+  .js.menu-aberto .nav{display:block}
+  .nav .wrap{display:flex;flex-direction:column;padding-top:6px;padding-bottom:12px}
+  .nav a{font-family:var(--serifa);font-size:19px;font-weight:600;padding:15px 2px;color:var(--noite);border-bottom:1px solid var(--linha)}
+  .nav a:last-child{border-bottom:0}
+  .navlarga{display:none}
+
+  /* topo no celular: uma tela inteira. Título à esquerda em cima, ela grande à direita saindo da tela, botão embaixo */
+  .topo{position:relative;padding:0;overflow:hidden;--H:calc(100vh - 54px);--H:calc(100svh - 54px);--c:calc(var(--H) - 176px);--d:46px}
+  .fundo{position:absolute;inset:0;pointer-events:none}
+  .fundo i{position:absolute;inset:0;display:block}
+  /* referência discreta à bandeira: a faixa clara vira listras e um punhado de estrelas fica no canto do título */
+  .f-banda{background:repeating-linear-gradient(353deg,rgba(255,255,255,.62) 0 7px,transparent 7px 14px);clip-path:polygon(0 calc(var(--c) - 106px),100% calc(var(--c) - var(--d) - 106px),100% calc(var(--c) - var(--d) - 18px),0 calc(var(--c) - 18px))}
+  .fundo .f-estrelas{inset:auto;left:0;top:calc(var(--c) - 109px);width:113px;height:57px;border-left:8px solid var(--ceu);transform:rotate(-6.7deg);transform-origin:0 0;background:var(--ceu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23181719' fill-opacity='.13' d='M12 3l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 17.3l-5.8 3.5 1.6-6.6-5.2-4.4 6.8-.5z'/%3E%3C/svg%3E") 0 2px/21px 18px repeat padding-box}
+  .fundo .f-banda2,.fundo .f-risca2,.fundo .f-trama,.fundo .f-canto{display:none}
+  .f-risca{background:var(--laranja);clip-path:polygon(0 calc(var(--c) - 6px),100% calc(var(--c) - var(--d) - 6px),100% calc(var(--c) - var(--d)),0 var(--c))}
+  .f-noite{background:var(--noite);clip-path:polygon(0 var(--c),100% calc(var(--c) - var(--d)),100% 100%,0 100%)}
+  .f-risca2{background:rgba(254,101,195,.3)}
+  .f-trama{background:repeating-linear-gradient(101deg,rgba(255,255,255,.05) 0 2px,transparent 2px 26px)}
+  .f-canto{background:var(--laranja)}
+  .topo .wrap{position:relative;display:flex;flex-direction:column;min-height:var(--H);padding-top:22px;padding-bottom:12px}
+  .topo h1{font-size:clamp(24px,8.5vw,40px)}
+  .topo h1 .l{display:block;overflow:hidden;padding-bottom:.1em;white-space:nowrap}
+  .topo h1 .l > span{display:block}
+  .topo h1 .l.destaque{margin-top:.08em;padding-bottom:0}
+  .topo h1 .l.destaque > span{display:inline-block;background:var(--laranja);padding:.04em .3em .14em .22em;clip-path:polygon(1.2% 0,100% 7%,98.8% 100%,0 93%)}
+  .topo h1 .l.destaque em{color:var(--noite)}
+  .figura{position:relative;flex:1;min-height:270px;margin:4px -20px 0}
+  .figura img{position:absolute;right:-9%;bottom:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+  .selos{position:absolute;left:20px;top:22px}
+  .selos p{margin:0 0 16px;padding-left:10px;border-left:3px solid var(--laranja);line-height:1.2}
+  .selos .estrelas{display:block;color:var(--laranja);font-size:12px;letter-spacing:1.5px;margin-bottom:3px}
+  .selos b{display:block;font-size:15px;color:var(--noite)}
+  .selos small{display:block;font-size:12.5px;color:var(--suave);margin-top:1px}
+  .acoes{display:grid;grid-template-columns:1fr;gap:8px;margin-top:-10px;position:relative}
+  .topo .acoes .btn{padding:15px 16px;font-size:16.5px;white-space:nowrap}
+  .topo .acoes .seta{display:inline}
+  .rolar{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:8px;font-size:14px;font-weight:500;color:#cfc3cc}
+  .rolar span{display:inline-block;animation:desce 1.6s ease-in-out infinite}
+  @keyframes desce{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+  @media (prefers-reduced-motion:reduce){.rolar span{animation:none}}
+  .nota{display:none;align-items:center;gap:10px;font-size:14.5px;margin:0}
+  .nota .estrelas{color:var(--laranja);font-size:17px;letter-spacing:1px}
+  .topo .sub{display:none;max-width:560px}
+
+  /* fatos */
+  .fatos{background:var(--noite);color:#fff}
+  .fatos .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .fato{padding:22px 0}
+  .fato:nth-child(odd){padding-right:14px;border-right:1px solid #39343c}
+  .fato:nth-child(even){padding-left:16px}
+  .fato:nth-child(n+3){border-top:1px solid #39343c}
+  .fato b{display:block;font-family:var(--serifa);font-weight:600;font-size:26px;line-height:1.1;color:#fff}
+  .fato b i{font-style:normal;color:var(--laranja)}
+  .fato span{font-size:13.5px;color:#cfc3cc;line-height:1.35;display:block;margin-top:5px}
+
+  .bloco{padding:56px 0}
+  .olho{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja-texto);margin-bottom:12px}
+  .olho::before{content:"";width:26px;height:4px;background:var(--laranja);transform:skewX(-28deg)}
+  .bloco h2{font-size:31px;margin-bottom:12px}
+  .bloco .lead{font-size:17.5px;max-width:600px;margin-bottom:26px}
+
+  /* serviços em linhas */
+
+  /* como funciona */
+  .como{background:var(--branco)}
+  /* como funciona: lista numerada compacta, número grande em serifa ao lado do texto, fio entre os passos */
+  .passos{counter-reset:p;border-top:2px solid var(--noite)}
+  .passo{display:grid;grid-template-columns:44px 1fr;column-gap:8px;padding:16px 0;border-bottom:1px solid var(--linha);counter-increment:p}
+  .passo::before{content:counter(p);grid-row:1/3;font-family:var(--serifa);font-style:italic;font-weight:600;font-size:40px;line-height:.9;color:var(--laranja)}
+  .passo h3{font-size:18.5px;margin-bottom:3px}
+  .passo p{font-size:15.5px;line-height:1.45}
+
+  /* pra quem é */
+  /* serviços: índice editorial em dois grupos, cada assunto abre no toque. Sem cartão, sem ícone, sem número */
+  /* no celular os dois grupos dividem o mesmo espaço: a chave mostra um por vez */
+  .chave{display:none;gap:26px;border-bottom:2px solid var(--noite);margin-top:6px}
+  .js .chave{display:flex}
+  .chave button{background:none;border:0;padding:10px 0 12px;margin-bottom:-2px;font:inherit;font-family:var(--serifa);font-weight:600;font-size:21px;color:var(--suave);border-bottom:4px solid transparent;cursor:pointer}
+  .chave button[aria-selected="true"]{color:var(--noite);border-bottom-color:var(--laranja)}
+  .js .grupos[data-ativo="0"] .grupo:nth-child(2),.js .grupos[data-ativo="1"] .grupo:nth-child(1){display:none}
+  .js .grupo{margin-top:0}
+  .js .grupo h3{display:none}
+  .grupo{margin-top:34px}
+  .grupo h3{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja-texto);border-top:2px solid var(--noite);padding-top:12px;margin-bottom:2px}
+  .grupo details{border-bottom:1px solid var(--linha)}
+  .grupo summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;cursor:pointer;list-style:none;font-family:var(--serifa);font-weight:600;font-size:21px;line-height:1.15;letter-spacing:-.01em;color:var(--noite)}
+  .grupo summary::-webkit-details-marker{display:none}
+  .grupo summary i{position:relative;flex:none;width:18px;height:18px}
+  .grupo summary i::before,.grupo summary i::after{content:"";position:absolute;left:0;right:0;top:8px;height:2px;background:var(--laranja);transition:transform .25s var(--saida)}
+  .grupo summary i::after{transform:rotate(90deg)}
+  .grupo details[open] summary i::after{transform:rotate(0)}
+  .grupo details[open] summary{color:var(--laranja-texto)}
+  .grupo .abre{padding:0 34px 16px 0}
+  .grupo .abre p{font-size:16.5px;margin-bottom:10px}
+  .grupo .abre a{font-weight:700;font-size:15.5px;color:var(--noite);border-bottom:2px solid var(--laranja);padding-bottom:2px}
+
+  .lista{display:grid;gap:0;border-top:1.5px solid var(--noite)}
+  .lista li{list-style:none;display:grid;grid-template-columns:26px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--linha);font-size:17px;color:var(--noite);font-weight:500;line-height:1.4}
+  .lista li::before{content:"";width:22px;height:5px;background:var(--laranja);transform:skewX(-28deg);margin-top:10px}
+
+  /* sobre */
+  .sobre{background:var(--noite);color:#ddd2da}
+  .sobre h2{color:#fff}
+  .sobre .olho{color:#ff8fd3}
+  .sobre p{margin-bottom:14px}
+  .sobre img{border-radius:14px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 78%;margin-bottom:28px}
+  .rasc{background:#fff3c4;color:#6b5510;padding:1px 6px;border-radius:4px;font-size:.92em}
+  .sobre .rasc,footer .rasc{background:#3a3f2a;color:#f1dc94}
+
+  /* avaliações */
+  .depo-grade{display:grid;gap:12px}
+  .depo{background:var(--branco);border-radius:14px;padding:22px 20px;font-size:16px;color:var(--suave)}
+  .depo .estrelas{color:var(--laranja);letter-spacing:2px;margin-bottom:8px}
+  .depo b{display:block;color:var(--noite);font-size:17px;margin-bottom:4px}
+
+  /* depoimentos: texto em letra de leitura, com estrelas, inicial e nome. Sem caixa */
+  .falas{margin-top:22px;border-top:2px solid var(--noite)}
+  .fala{margin:0;padding:20px 0;border-bottom:1px solid var(--linha);display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start}
+  .fala .ini{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--noite);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--serifa);font-weight:600;font-size:20px}
+  .fala figcaption{font-size:14px;color:var(--suave);line-height:1.35}
+  .fala figcaption b{display:block;font-size:16px;color:var(--noite)}
+  .fala .estrelas{color:var(--laranja);font-size:13px;letter-spacing:2px;margin-left:8px}
+  .fala blockquote{grid-column:2;margin:8px 0 0;font-size:17px;line-height:1.5;color:var(--texto)}
+  .fonte{margin-top:18px;font-size:14.5px;color:var(--suave)}
+  .fonte a{font-weight:700;color:var(--noite);border-bottom:2px solid var(--laranja);padding-bottom:1px;white-space:nowrap}
+
+
+  footer{background:var(--noite);color:#cfc3cc;font-size:15px;padding:40px 0 104px;scroll-margin-top:54px}
+  footer .wrap{display:grid;gap:26px}
+  footer h3{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+  footer a{color:#fff;text-decoration:underline;text-decoration-color:#5d5561;text-underline-offset:3px}
+  footer a:hover{text-decoration-color:var(--laranja)}
+  footer .marca{text-decoration:none}
+  footer .marca{color:#fff}
+  footer .marca span{color:#fe65c3}
+  footer .marca span b{color:#fff}
+  footer .fim{font-size:13px;color:#978c96;border-top:1px solid #39343c;padding-top:20px}
+  .redes{display:flex;gap:10px;margin-top:14px}
+  .redes a{display:flex;align-items:center;gap:8px;text-decoration:none;border:1.5px solid #4a434d;border-radius:10px;padding:10px 14px;font-weight:600;font-size:14.5px}
+  .redes a:hover{border-color:var(--laranja)}
+  .redes svg{width:18px;height:18px}
+
+  /* barra fixa de contato no celular */
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(16,23,43,.96);backdrop-filter:blur(8px)}
+  .js .barra{transform:translateY(110%);transition:transform .28s ease}
+  .js .barra.visivel{transform:none}
+  @media (prefers-reduced-motion:reduce){.js .barra{transition:none}}
+  .barra .btn{min-height:50px;padding:10px 12px;font-size:15.5px}
+  .barra .btn.vazado{background:transparent;color:#fff;border-color:#5d5561}
+
+  /* movimento: só o título entra por linhas; o resto da página aparece sem depender de animação */
+  .js .topo h1 .l > span{transform:translateY(105%);transition:transform .75s var(--saida);transition-delay:calc(var(--i,0)*100ms)}
+  .js .topo.pronto h1 .l > span{transform:none}
+  /* entrada ao rolar: cada item sobe e aparece uma vez, em sequência dentro do grupo, e depois fica parado */
+  .js .revela{opacity:0;transform:translateY(26px);transition:opacity .7s var(--saida),transform .7s var(--saida);transition-delay:calc(var(--n,0)*80ms)}
+  .js .revela.visto{opacity:1;transform:none}
+  .js .olho.revela::before{transform:skewX(-28deg) scaleX(0);transform-origin:left;transition:transform .6s var(--saida) .25s}
+  .js .olho.revela.visto::before{transform:skewX(-28deg) scaleX(1)}
+  @media (prefers-reduced-motion:reduce){.js .revela,.js .olho.revela::before{opacity:1;transform:none;transition:none}.js .olho.revela::before{transform:skewX(-28deg)}}
+  @media (prefers-reduced-motion:reduce){
+    .js .topo h1 .l > span{transform:none;transition:none}
+  }
+
+  /* computador */
+  @media (min-width:900px){
+    body{font-size:18px;padding-bottom:0}
+    .wrap{padding:0 40px}
+    .faixa{font-size:14.5px}
+    header .wrap{height:72px}
+    .marca .logo{height:42px;width:42px}
+    .marca span b{font-size:15px}
+    header .btn{display:flex;min-height:46px;padding:10px 20px;font-size:15.5px;border-radius:10px}
+    .js header .btn{opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s}
+    .js.passou header .btn{opacity:1;visibility:visible}
+    .nav,.js .nav,.js.menu-aberto .nav{display:none}
+    .js .menu-btn{display:none}
+    .navlarga{display:flex;gap:6px;margin-left:auto;margin-right:8px}
+    .navlarga a{font-size:15.5px;font-weight:500;padding:8px 12px;border-radius:8px}
+    .navlarga a:hover{background:var(--ceu-2);color:var(--noite)}
+    .topo{padding:0;--x1:63%;--x2:50%}
+    .fundo .f-banda2,.fundo .f-risca2,.fundo .f-trama,.fundo .f-canto{display:block}
+    .f-banda{background:repeating-linear-gradient(348deg,rgba(255,255,255,.36) 0 11px,transparent 11px 22px);clip-path:polygon(0 30%,var(--x1) 4%,var(--x1) 20%,0 50%)}
+    .fundo .f-estrelas{top:14px;right:auto;left:max(24px,calc(50% - 560px));width:150px;height:52px;transform:none;border-left:0;opacity:.55;background-color:transparent;background-position:0 0;background-size:30px 26px}
+    .f-banda2{clip-path:polygon(0 66%,var(--x1) 38%,var(--x1) 44%,0 73%)}
+    .f-risca2{clip-path:polygon(calc(var(--x1) - 3.1%) 0,calc(var(--x1) - 2.5%) 0,calc(var(--x2) - 2.5%) 100%,calc(var(--x2) - 3.1%) 100%)}
+    .f-risca{clip-path:polygon(calc(var(--x1) - 1.5%) 0,var(--x1) 0,var(--x2) 100%,calc(var(--x2) - 1.5%) 100%)}
+    .f-noite,.f-trama{clip-path:polygon(var(--x1) 0,100% 0,100% 100%,var(--x2) 100%)}
+    .f-canto{clip-path:polygon(100% 70%,100% 100%,91% 100%)}
+    .topo .wrap{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:56px;min-height:640px;padding-top:0;padding-bottom:0}
+    .topo h1{font-size:clamp(38px,4.1vw,52px);grid-column:1;grid-row:1;align-self:end;padding-top:88px}
+    .topo .resto{grid-column:1;grid-row:2;display:flex;flex-direction:column;padding-bottom:88px;max-width:470px}
+    .topo .sub{display:block;order:1;font-size:20px;margin:22px 0 22px;color:var(--texto)}
+    .nota{display:flex;order:2;margin:0 0 26px;color:var(--suave)}
+    .selos,.rolar{display:none}
+    .nota b{color:var(--noite);font-size:16px}
+    .acoes{order:3;grid-template-columns:auto;justify-content:start;gap:12px;margin-top:0}
+    .topo .acoes .btn{padding:16px 30px;font-size:17px}
+    .topo .acoes .seta{display:inline}
+    .figura{grid-column:2;grid-row:1/3;align-self:end;height:600px;margin:0}
+    .figura img{left:50%;right:auto;transform:translateX(-50%);-webkit-mask-image:none;mask-image:none}
+    .fatos .wrap{grid-template-columns:repeat(4,1fr)}
+    .fatos .fato{padding:30px 24px 30px 0;border:0}
+    .fatos .fato + .fato{padding-left:28px;border-left:1px solid #39343c}
+    .fato b{font-size:32px}
+    .fato span{font-size:14.5px}
+    .bloco{padding:104px 0}
+    .bloco h2{font-size:46px;margin-bottom:16px}
+    .bloco .lead{font-size:19.5px;margin-bottom:40px}
+    .serv .grupos{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:20px}
+    .grupo{margin-top:0}
+    .js .chave{display:none}
+    .js .grupos[data-ativo] .grupo:nth-child(n){display:block}
+    .js .grupo h3{display:block}
+    .grupo h3{font-size:13.5px}
+    .grupo summary{font-size:27px;padding:20px 0}
+    .grupo .abre p{font-size:17.5px}
+    .falas{display:grid;grid-template-columns:1fr 1fr;column-gap:72px}
+    .fala{padding:28px 0}
+    .fala blockquote{font-size:18.5px}
+    .passos{display:grid;grid-template-columns:repeat(3,1fr);column-gap:48px}
+    .passo{grid-template-columns:64px 1fr;padding:28px 0 0;border-bottom:0}
+    .passo::before{font-size:62px}
+    .passo h3{font-size:22px;margin-bottom:6px}
+    .passo p{font-size:17px}
+    .quem .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+    .lista li{font-size:20px;padding:22px 0}
+    .sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+    .sobre img{margin-bottom:0}
+    .sobre p{font-size:19px;max-width:560px}
+    .depo-grade{grid-template-columns:repeat(3,1fr);gap:18px}
+    .depo{padding:28px}
+    footer{padding:64px 0 44px}
+    footer .wrap{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px}
+    footer .fim{grid-column:1/-1}
+    .barra{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="faixa so-largo"><b>Em Orlando, com atendimento nos 50 estados.</b> Contabilidade para brasileiros nos Estados Unidos, em português.</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="marca" aria-label="Claudia Lima Tax &amp; Accounting"><img class="logo" src="img/logo.png" width="240" height="240" alt=""><span><b>Claudia Lima</b>Tax &amp; Accounting</span></a>
+    <nav class="navlarga" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#como">Como funciona</a>
+      <a href="#quem">Para quem é</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#avaliacoes">Avaliações</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <a class="btn noite" href="https://wa.me/14075527903">
+      <svg class="wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<nav class="nav" id="menu" aria-label="Seções">
+  <div class="wrap">
+    <a href="#servicos">Serviços</a>
+    <a href="#como">Como funciona</a>
+    <a href="#quem">Para quem é</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<main>
+<div class="topo">
+  <div class="fundo" aria-hidden="true"><i class="f-banda"></i><i class="f-estrelas"></i><i class="f-banda2"></i><i class="f-risca2"></i><i class="f-risca"></i><i class="f-noite"></i><i class="f-trama"></i><i class="f-canto"></i></div>
+  <div class="wrap">
+    <h1>
+      <span class="l" style="--i:0"><span>Contabilidade</span></span>
+      <span class="l" style="--i:1"><span>para brasileiros</span></span>
+      <span class="l destaque" style="--i:2"><span><em>nos Estados Unidos</em></span></span>
+    </h1>
+    <div class="figura"><img src="img/claudia-hero.png" width="451" height="952" alt="Claudia Lima, fundadora do escritório, de terno azul escuro e camisa clara, com as mãos nos bolsos"><div class="selos"><p><span class="estrelas" aria-hidden="true">★★★★★</span><b>5,0 no Google</b><small>227 avaliações</small></p><p><b>Nos 50 estados</b><small>Atendimento à distância</small></p></div></div>
+    <div class="resto">
+      <div class="acoes">
+        <a class="btn cheio" href="https://wa.me/14075527903">Falar no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+      </div>
+      <a class="rolar" href="#servicos">Ver os serviços <span aria-hidden="true">↓</span></a>
+      <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>5,0</b> no Google, com 227 avaliações</span></p>
+      <p class="sub">Imposto de renda, abertura de empresa, ITIN e contabilidade mensal resolvidos em português, com uma equipe que explica cada etapa antes de você fechar.</p>
+    </div>
+  </div>
+</div>
+
+<div class="fatos">
+  <div class="wrap">
+    <div class="fato"><b>5,0 <i>★</i></b><span>de nota no Google, com 227 avaliações</span></div>
+    <div class="fato"><b><i>50</i> estados</b><span>atendimento à distância em todo o país</span></div>
+    <div class="fato"><b>Em <i>Orlando</i></b><span>escritório na Flórida, com equipe própria</span></div>
+    <div class="fato"><b>Em <i>português</i></b><span>do primeiro contato à entrega</span></div>
+  </div>
+</div>
+
+<section class="bloco serv" id="servicos">
+  <div class="wrap">
+    <div class="lado">
+      <p class="olho">Serviços</p>
+      <h2>Do imposto à abertura da empresa, <em>em um só lugar.</em></h2>
+      <p class="lead">Toque em um serviço para ver os detalhes e os valores.</p>
+    </div>
+    <div class="chave" role="tablist" aria-label="Tipo de serviço"><button type="button" role="tab" aria-selected="true">Empresas</button><button type="button" role="tab" aria-selected="false">Pessoa física</button></div>
+    <div class="grupos" data-ativo="0">
+      <div class="grupo">
+        <h3>Empresas</h3>
+        <details>
+          <summary><span>Abertura de empresa</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>LLC por US$ 310 ou Corporation por US$ 230 na Flórida, com as taxas estaduais de abertura e o EIN por fax incluídos.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20abertura%20de%20empresa.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>Imposto de renda empresarial</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Declaração de LLCs e Corporations, conforme os documentos e a forma de tributação da empresa.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20imposto%20de%20renda%20da%20empresa.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>Contabilidade mensal</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Bookkeeping a partir de US$ 60 por mês, com demonstrativo de resultado e balanço mensal.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20contabilidade%20mensal.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>EIN</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Pedido do número fiscal da empresa ao IRS: por fax, US$ 100; pela modalidade online, para casos elegíveis, US$ 150.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20o%20EIN%20da%20minha%20empresa.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>Registered Agent e endereço</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Agente registrado na Flórida por US$ 60 por ano e endereço em Orlando para o registro da empresa por US$ 40 por mês.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20Registered%20Agent%20e%20endere%C3%A7o.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>Documentos e alterações</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Operating Agreement da LLC por US$ 145. Alteração de nome ou de sócios na Flórida por US$ 95, com taxas estaduais incluídas.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20documentos%20e%20altera%C3%A7%C3%B5es%20da%20empresa.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+      </div>
+      <div class="grupo">
+        <h3>Pessoa física</h3>
+        <details>
+          <summary><span>Imposto de renda pessoal</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Sua declaração preparada com base nos seus rendimentos, documentos e situação fiscal.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20imposto%20de%20renda%20pessoal.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+        <details>
+          <summary><span>ITIN</span><i aria-hidden="true"></i></summary>
+          <div class="abre"><p>Pedido ou renovação do número fiscal para quem não é elegível ao Social Security Number.</p><a href="https://wa.me/14075527903?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20ITIN.">Falar sobre isso no WhatsApp <span aria-hidden="true">→</span></a></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco como" id="como">
+  <div class="wrap">
+    <p class="olho revela">Como funciona</p>
+    <h2 class="revela">Simples, do primeiro contato à entrega.</h2>
+    <p class="lead revela">Três passos, e você sabe o valor e os documentos antes de fechar.</p>
+    <div class="passos">
+      <div class="passo revela" style="--i:0"><h3>Você conta o que precisa</h3><p>Manda uma mensagem dizendo se é imposto, empresa ou ITIN. A resposta vem em português.</p></div>
+      <div class="passo revela" style="--i:1"><h3>A gente mostra o caminho</h3><p>A equipe confere o seu caso e explica o que está incluído, o valor e os documentos.</p></div>
+      <div class="passo revela" style="--i:2"><h3>Você acompanha tudo</h3><p>Você envia os documentos e segue cada etapa com a equipe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco quem" id="quem">
+  <div class="wrap">
+    <div>
+      <p class="olho revela">Para quem é</p>
+      <h2 class="revela">A Claudia Lima é para você que</h2>
+    </div>
+    <ul class="lista">
+      <li class="revela">tem empresa nos Estados Unidos e quer a contabilidade em dia;</li>
+      <li class="revela">vai abrir uma empresa, morando aqui ou no Brasil;</li>
+      <li class="revela">precisa declarar imposto e prefere resolver em português;</li>
+      <li class="revela">precisa solicitar ou renovar o ITIN;</li>
+      <li class="revela">mora em outro estado e quer ser atendido à distância.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="bloco sobre" id="sobre">
+  <div class="wrap">
+    <div>
+      <p class="olho revela">Sobre</p>
+      <h2 class="revela">Quem cuida da sua contabilidade tem nome e rosto.</h2>
+    </div>
+    <div>
+      <p class="revela">Claudia Giraldelli Lima fundou o escritório em Orlando, na Flórida, e atende com a equipe brasileiros em todos os estados.</p>
+      <p class="revela">O atendimento começa ouvindo a sua situação. Depois, a equipe explica o serviço, os documentos e as etapas em português, para você saber o que vem a seguir.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco depo" id="avaliacoes">
+  <div class="wrap">
+    <p class="olho revela">Avaliações</p>
+    <h2 class="revela">Nota 5,0 no Google, em 227 avaliações.</h2>
+    <div class="falas">
+      <figure class="fala"><span class="ini" aria-hidden="true">F</span><figcaption><b>Fatima N. <span class="estrelas" aria-label="5 estrelas">★★★★★</span></b>Atendimento da equipe</figcaption><blockquote>“Explicaram tudo com muita clareza e me deixaram muito segura.”</blockquote></figure>
+      <figure class="fala"><span class="ini" aria-hidden="true">A</span><figcaption><b>Andressa C. <span class="estrelas" aria-label="5 estrelas">★★★★★</span></b>Imposto da empresa</figcaption><blockquote>“Me ajudaram muito com o primeiro imposto da empresa.”</blockquote></figure>
+      <figure class="fala"><span class="ini" aria-hidden="true">A</span><figcaption><b>Alan O. <span class="estrelas" aria-label="5 estrelas">★★★★★</span></b>Abertura de empresa</figcaption><blockquote>“Minha empresa foi aprovada com 07 dias, estou muito satisfeito.”</blockquote></figure>
+      <figure class="fala"><span class="ini" aria-hidden="true">C</span><figcaption><b>Chris L. <span class="estrelas" aria-label="5 estrelas">★★★★★</span></b>Questões fiscais</figcaption><blockquote>“São profissionais, ágeis e sempre prontos para tirar dúvidas.”</blockquote></figure>
+    </div>
+    <p class="fonte revela">Trechos de depoimentos publicados no site do escritório. <a href="https://www.google.com/maps/search/?api=1&amp;query=Claudia+Lima+Tax+%26+Accounting+Orlando+FL" rel="noopener">Ver as avaliações no Google <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <div>
+      <a href="#" class="marca"><img class="logo" src="img/logo.png" width="240" height="240" alt=""><span><b>Claudia Lima</b>Tax &amp; Accounting</span></a>
+    </div>
+    <div><h3>Escritório</h3>2121 S Hiawassee Rd, Suite 116, Office 96<br>Orlando, FL 32835</div>
+    <div><h3>Contato</h3><a href="tel:+14075527903">(407) 552-7903</a><br><a href="mailto:info@claudialimatax.com">info@claudialimatax.com</a></div>
+    <p class="fim">© 2026 Claudia Lima Tax &amp; Accounting</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn cheio" href="https://wa.me/14075527903">
+    <svg class="wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    document.querySelector('.topo').classList.add('pronto');
+  });});
+})();
+  // uma ação de contato por vez: a barra fixa (celular) e o botão do cabeçalho (computador) só entram quando os botões da hero saem da tela
+  (function(){
+    var barra=document.querySelector('.barra'),acoes=document.querySelector('.topo .acoes');
+    if(!barra||!acoes)return;
+    function ver(){var p=acoes.getBoundingClientRect().bottom<60;barra.classList.toggle('visivel',p);document.documentElement.classList.toggle('passou',p);}
+    addEventListener('scroll',ver,{passive:true});addEventListener('resize',ver);ver();
+  })();
+  // menu do celular
+  (function(){
+    var b=document.querySelector('.menu-btn'),h=document.documentElement,n=document.getElementById('menu');
+    if(!b||!n)return;
+    function por(a){h.classList.toggle('menu-aberto',a);b.setAttribute('aria-expanded',a?'true':'false');b.setAttribute('aria-label',a?'Fechar menu':'Abrir menu');}
+    b.addEventListener('click',function(){por(!h.classList.contains('menu-aberto'));});
+    n.addEventListener('click',function(e){if(e.target.closest('a'))por(false);});
+    addEventListener('keydown',function(e){if(e.key==='Escape')por(false);});
+  })();
+  // entrada ao rolar
+  (function(){
+    var sel='.fato,.bloco .olho,.bloco h2,.bloco .lead,.grupo h3,.grupo details,.passo,.lista li,.fala,.fonte,.sobre p,.sobre img,footer .wrap > *';
+    var els=[].slice.call(document.querySelectorAll(sel));
+    els.forEach(function(e){
+      e.classList.add('revela');
+      var n=0,a=e;while((a=a.previousElementSibling))if(a.classList.contains('revela'))n++;
+      e.style.setProperty('--n',Math.min(n,6));
+    });
+    function ver(){
+      var h=innerHeight*.9;
+      els=els.filter(function(e){if(e.getBoundingClientRect().top<h){e.classList.add('visto');return false;}return true;});
+      if(!els.length){removeEventListener('scroll',ver);removeEventListener('resize',ver);}
+    }
+    addEventListener('scroll',ver,{passive:true});addEventListener('resize',ver);
+    if(document.readyState==='complete')setTimeout(ver,60);else addEventListener('load',function(){setTimeout(ver,60);});
+  })();
+  // chave de serviços (celular)
+  (function(){
+    var bs=document.querySelectorAll('.chave button'),g=document.querySelector('.grupos');
+    if(!g)return;
+    [].forEach.call(bs,function(b,i){b.addEventListener('click',function(){
+      g.setAttribute('data-ativo',i);
+      [].forEach.call(bs,function(x,k){x.setAttribute('aria-selected',k===i?'true':'false');});
+    });});
+  })();
+</script>
+</body>
+</html>
