@@ -239,6 +239,27 @@
   }
 
   /* computador */
+  /* identidade da Claudia: cabeçalho e topo escuros, rosa por cima */
+  .faixa{background:var(--laranja);color:var(--noite)}
+  .faixa b{color:var(--noite)}
+  header{background:rgba(24,23,25,.93);border-bottom-color:#39343c}
+  .marca,.marca span b{color:#fff}
+  .marca span{color:var(--laranja)}
+  .marca .logo{background:none}
+  .menu-btn i{background:#fff}
+  .nav{background:var(--noite);border-bottom-color:#39343c}
+  .nav a{color:#fff;border-bottom-color:#39343c}
+  header .btn.noite{background:var(--laranja);color:var(--noite)}
+  header .btn.noite:hover{background:#f04fb2}
+  .topo{background:radial-gradient(90% 55% at 72% 46%,rgba(254,101,195,.3),transparent 70%),var(--noite)}
+  .topo h1{color:#fff}
+  .f-banda{background:repeating-linear-gradient(353deg,rgba(255,255,255,.07) 0 7px,transparent 7px 14px)}
+  .fundo .f-estrelas{border-left-color:var(--noite);background-color:var(--noite);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffffff' fill-opacity='.2' d='M12 3l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 17.3l-5.8 3.5 1.6-6.6-5.2-4.4 6.8-.5z'/%3E%3C/svg%3E")}
+  .f-noite{background:#0e0d0f}
+  .selos b{color:#fff}
+  .selos small{color:#cfc3cc}
+  .figura img{right:1%;top:0;bottom:auto;height:126%;-webkit-mask-image:linear-gradient(#000 70%,transparent 80%);mask-image:linear-gradient(#000 70%,transparent 80%)}
+
   @media (min-width:900px){
     body{font-size:18px;padding-bottom:0}
     .wrap{padding:0 40px}
@@ -311,6 +332,22 @@
     footer .fim{grid-column:1/-1}
     .barra{display:none}
   }
+  @media (min-width:900px){
+    .navlarga a{color:#eadfe7}
+    .navlarga a:hover{background:#2c282e;color:#fff}
+    .topo{background:var(--noite)}
+    .f-banda{background:repeating-linear-gradient(348deg,rgba(255,255,255,.06) 0 11px,transparent 11px 22px)}
+    .fundo .f-estrelas{background-color:transparent;opacity:.8}
+    .f-noite{background:linear-gradient(165deg,#fe65c3,#d8409f)}
+    .f-trama{background:repeating-linear-gradient(101deg,rgba(255,255,255,.12) 0 2px,transparent 2px 26px)}
+    .f-risca{background:#ffb1e1}
+    .f-canto{background:var(--noite)}
+    .topo .sub{color:#ddd2da}
+    .nota{color:#cfc3cc}
+    .nota b{color:#fff}
+    .figura{height:640px}
+    .figura img{left:50%;right:auto;top:0;height:118%;-webkit-mask-image:none;mask-image:none}
+  }
 </style>
 </head>
 <body>
@@ -351,9 +388,9 @@
   <div class="fundo" aria-hidden="true"><i class="f-banda"></i><i class="f-estrelas"></i><i class="f-banda2"></i><i class="f-risca2"></i><i class="f-risca"></i><i class="f-noite"></i><i class="f-trama"></i><i class="f-canto"></i></div>
   <div class="wrap">
     <h1>
-      <span class="l" style="--i:0"><span>Empresa e imposto</span></span>
-      <span class="l" style="--i:1"><span>nos Estados Unidos,</span></span>
-      <span class="l destaque" style="--i:2"><span><em>com valores abertos</em></span></span>
+      <span class="l" style="--i:0"><span>Seu imposto e</span></span>
+      <span class="l" style="--i:1"><span>sua empresa em dia</span></span>
+      <span class="l destaque" style="--i:2"><span><em>nos Estados Unidos</em></span></span>
     </h1>
     <div class="figura"><img src="img/claudia-hero.png" width="451" height="952" alt="Claudia Lima, fundadora do escritório, de terno azul escuro e camisa clara, com as mãos nos bolsos"><div class="selos"><p><span class="estrelas" aria-hidden="true">★★★★★</span><b>5,0 no Google</b><small>227 avaliações</small></p><p><b>Nos 50 estados</b><small>Atendimento à distância</small></p></div></div>
     <div class="resto">
@@ -362,7 +399,7 @@
       </div>
       <a class="rolar" href="#servicos">Ver os serviços <span aria-hidden="true">↓</span></a>
       <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>5,0</b> no Google, com 227 avaliações</span></p>
-      <p class="sub">Abertura de empresa, imposto de renda, ITIN e contabilidade mensal para brasileiros, em português. Você vê os valores aqui e confirma tudo com a equipe antes de fechar.</p>
+      <p class="sub">Imposto de renda, abertura de empresa, ITIN e contabilidade mensal para brasileiros, em português, com uma equipe que explica cada etapa antes de você fechar.</p>
     </div>
   </div>
 </div>
