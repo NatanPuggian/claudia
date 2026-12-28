@@ -66,7 +66,7 @@
   .rolar{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px;padding:8px;font-size:14px;font-weight:600;color:var(--claro)}
   .rolar span{display:inline-block;animation:desce 1.6s ease-in-out infinite}
   @keyframes desce{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
-  .topo .sub{display:none}
+  .topo .sub,.cred.larga{display:none}
 
   /* bandeira ao fundo, bem apagada, ondulando em tiras */
   .bandeira{position:absolute;left:-14%;top:19%;width:128%;aspect-ratio:1.9;display:flex;opacity:.085;transform:rotate(-5deg);pointer-events:none;-webkit-mask-image:radial-gradient(ellipse closest-side,#000 50%,transparent);mask-image:radial-gradient(ellipse closest-side,#000 50%,transparent)}
@@ -167,16 +167,20 @@
     .navlarga a{font-size:15px;font-weight:600;padding:8px 12px;border-radius:8px;color:var(--claro)}
     .navlarga a:hover{background:var(--carvao);color:#fff}
     header .btn{display:flex;min-height:46px;padding:10px 20px;font-size:15px;border-radius:12px}
-    .topo .wrap{display:grid;grid-template-columns:1.05fr .95fr;grid-template-rows:auto auto auto 1fr;column-gap:40px;min-height:660px;padding-top:84px;padding-bottom:0;align-content:start}
-    .prova{grid-column:1;font-size:14.5px}
-    .topo h1{grid-column:1;font-size:clamp(44px,4.6vw,62px);margin-top:22px}
-    .topo .sub{display:block;grid-column:1;font-size:19px;color:var(--claro);max-width:480px;margin:20px 0 28px}
-    .topo .btn{grid-column:1;justify-self:start;align-self:start;margin-top:0;padding:16px 30px;font-size:17px}
-    .figura{grid-column:2;grid-row:1/5;margin:-84px 0 0;min-height:660px}
-    .anel{width:520px;top:10%;transform:translateX(-50%)}
-    .figura img{height:138%;top:4%;transform:translateX(-50%);-webkit-mask-image:none;mask-image:none}
-    .cred{left:0;top:230px}
-    .bandeira{left:-4%;top:8%;width:74%}
+    .topo .wrap{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr auto auto auto auto auto 1.2fr;column-gap:32px;min-height:clamp(640px,calc(100vh - 72px),820px);padding-top:0;padding-bottom:0}
+    .prova{grid-column:1;grid-row:2;justify-self:start;font-size:14.5px}
+    .topo h1{grid-column:1;grid-row:3;font-size:clamp(40px,4.3vw,64px);margin-top:22px}
+    .topo h1 span{white-space:nowrap}
+    .topo .sub{display:block;grid-column:1;grid-row:4;font-size:19px;color:var(--claro);max-width:500px;margin:20px 0 28px}
+    .topo .btn{grid-column:1;grid-row:5;justify-self:start;align-self:start;margin-top:0;padding:16px 30px;font-size:17px}
+    .figura .cred{display:none}
+    .cred.larga{position:static;display:flex;gap:32px;grid-column:1;grid-row:6;margin-top:36px}
+    .cred.larga p{font-size:13.5px}
+    .cred.larga b{font-size:16.5px}
+    .figura{grid-column:2;grid-row:1/8;margin:0;min-height:0}
+    .anel{width:min(520px,36vw);top:12%;transform:translateX(-50%)}
+    .figura img{height:136%;top:5%;transform:translateX(-50%);-webkit-mask-image:none;mask-image:none}
+        .bandeira{left:-4%;top:8%;width:74%}
     .bloco{padding:104px 0}
     .bloco h2{font-size:48px;margin-bottom:16px}
     .lead{font-size:19px;margin-bottom:36px;max-width:620px}
@@ -231,6 +235,7 @@
       <div class="cred"><p><b>Tax Pro</b>no diretório oficial do IRS</p><p><b>Nos 50 estados</b>atendimento à distância</p></div>
     </div>
     <a class="btn" href="https://wa.me/14075527903">Falar no WhatsApp <span aria-hidden="true">→</span></a>
+    <div class="cred larga"><p><b>Tax Pro</b>no diretório oficial do IRS</p><p><b>Nos 50 estados</b>atendimento à distância</p></div>
     <a class="rolar" href="#avaliacoes">Ver avaliações e valores <span aria-hidden="true">↓</span></a>
   </div>
 </div>
